@@ -1,0 +1,397 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<BaseLayout 
+  title="خدماتنا - سطحة جدة | نقل السيارات والمساعدة على الطريق" 
+  description="خدمات سطحة متكاملة في جدة: نقل السيارات، المساعدة على الطريق، الإنقاذ الطارئ، والنقل بين المدن. خدمة 24/7 بأسعار مناسبة."
+  keywords="خدمات سطحة جدة, نقل سيارات, مساعدة على الطريق, إنقاذ سيارات, سطحة 24 ساعة, نقل بين المدن, سطحة طوارئ"
+>
+  <Header />
+  
+  <main class="flex-1 pt-8 pb-24">
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-primary-600 to-primary-800 text-white py-16">
+      <div class="container mx-auto px-4 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-6 arabic-text">
+          خدماتنا المتميزة في جدة
+        </h1>
+        <p class="text-xl md:text-2xl opacity-90 max-w-3xl mx-auto">
+          نلتزم بتقديم خدمات نقل السيارات والمساعدة على الطريق بأعلى معايير الجودة والسرعة لسكان جدة والمناطق المجاورة
+        </p>
+      </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <!-- Service 1: نقل السيارات -->
+          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+            <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mb-6 mx-auto">
+              <svg class="w-8 h-8 text-primary-600" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.22.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">نقل السيارات</h3>
+            <p class="text-gray-600 text-center mb-6 leading-relaxed">
+              خدمة نقل شاملة للسيارات المعطلة، المتضررة من الحوادث، أو السيارات الجديدة من المعارض إلى وجهتك المطلوبة
+            </p>
+            <ul class="space-y-2 text-sm text-gray-700">
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-primary-500 rounded-full mr-3"></span>
+                نقل السيارات المعطلة
+              </li>
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-primary-500 rounded-full mr-3"></span>
+                نقل سيارات الحوادث
+              </li>
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-primary-500 rounded-full mr-3"></span>
+                نقل السيارات الجديدة
+              </li>
+            </ul>
+          </div>
+
+          <!-- Service 2: المساعدة على الطريق -->
+          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+            <div class="w-16 h-16 bg-secondary-100 rounded-full flex items-center justify-center mb-6 mx-auto">
+              <svg class="w-8 h-8 text-secondary-600" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                <path d="M12 6v6l4 2-1 1.5-5-3V6z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">المساعدة على الطريق</h3>
+            <p class="text-gray-600 text-center mb-6 leading-relaxed">
+              خدمات مساعدة فورية على الطريق لحل المشاكل البسيطة دون الحاجة لنقل السيارة
+            </p>
+            <ul class="space-y-2 text-sm text-gray-700">
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-secondary-500 rounded-full mr-3"></span>
+                تشغيل البطارية
+              </li>
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-secondary-500 rounded-full mr-3"></span>
+                تغيير الإطارات
+              </li>
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-secondary-500 rounded-full mr-3"></span>
+                توصيل الوقود
+              </li>
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-secondary-500 rounded-full mr-3"></span>
+                فتح السيارات المقفلة
+              </li>
+            </ul>
+          </div>
+
+          <!-- Service 3: الإنقاذ الطارئ -->
+          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+            <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mb-6 mx-auto">
+              <svg class="w-8 h-8 text-red-600" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">الإنقاذ الطارئ 24/7</h3>
+            <p class="text-gray-600 text-center mb-6 leading-relaxed">
+              خدمة إنقاذ فورية على مدار الساعة للحالات الطارئة في جميع أنحاء جدة
+            </p>
+            <ul class="space-y-2 text-sm text-gray-700">
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-red-500 rounded-full mr-3"></span>
+                استجابة سريعة خلال 15-30 دقيقة
+              </li>
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-red-500 rounded-full mr-3"></span>
+                خدمة على مدار الساعة
+              </li>
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-red-500 rounded-full mr-3"></span>
+                فريق مدرب ومعدات حديثة
+              </li>
+            </ul>
+          </div>
+
+          <!-- Service 4: النقل بين المدن -->
+          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+            <div class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mb-6 mx-auto">
+              <svg class="w-8 h-8 text-accent-600" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">النقل بين المدن</h3>
+            <p class="text-gray-600 text-center mb-6 leading-relaxed">
+              خدمة نقل السيارات للمسافات الطويلة بين جدة والمدن الأخرى بأمان تام
+            </p>
+            <ul class="space-y-2 text-sm text-gray-700">
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-accent-500 rounded-full mr-3"></span>
+                نقل إلى الرياض ومكة والمدينة
+              </li>
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-accent-500 rounded-full mr-3"></span>
+                تأمين شامل أثناء النقل
+              </li>
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-accent-500 rounded-full mr-3"></span>
+                تتبع مباشر للرحلة
+              </li>
+            </ul>
+          </div>
+
+          <!-- Service 5: خدمات الشركات -->
+          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+            <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mb-6 mx-auto">
+              <svg class="w-8 h-8 text-purple-600" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">خدمات الشركات والمعارض</h3>
+            <p class="text-gray-600 text-center mb-6 leading-relaxed">
+              حلول مخصصة لأصحاب الشركات ومعارض السيارات لنقل عدة سيارات بكفاءة
+            </p>
+            <ul class="space-y-2 text-sm text-gray-700">
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-purple-500 rounded-full mr-3"></span>
+                نقل متعدد السيارات
+              </li>
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-purple-500 rounded-full mr-3"></span>
+                أسعار خاصة للشركات
+              </li>
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-purple-500 rounded-full mr-3"></span>
+                جدولة مرنة للنقل
+              </li>
+            </ul>
+          </div>
+
+          <!-- Service 6: خدمات إضافية -->
+          <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+            <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mb-6 mx-auto">
+              <svg class="w-8 h-8 text-indigo-600" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-4 text-center">خدمات إضافية</h3>
+            <p class="text-gray-600 text-center mb-6 leading-relaxed">
+              خدمات متنوعة لتلبية جميع احتياجاتك المتعلقة بالسيارات
+            </p>
+            <ul class="space-y-2 text-sm text-gray-700">
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-indigo-500 rounded-full mr-3"></span>
+                نقل الدراجات النارية
+              </li>
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-indigo-500 rounded-full mr-3"></span>
+                نقل المعدات الثقيلة
+              </li>
+              <li class="flex items-center">
+                <span class="w-2 h-2 bg-indigo-500 rounded-full mr-3"></span>
+                خدمة التوصيل للمنزل
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+            لماذا نحن الخيار الأفضل؟
+          </h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            نتميز بالخبرة الطويلة والالتزام بأعلى معايير الجودة في خدمة عملائنا
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- Advantage 1 -->
+          <div class="text-center group">
+            <div class="w-20 h-20 bg-gradient-to-br from-primary-500 to-primary-700 rounded-full flex items-center justify-center mb-4 mx-auto group-hover:scale-110 transition-transform duration-300">
+              <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M13 3c-4.97 0-9 4.03-9 9H1l3.89 3.89.07.14L9 12H6c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42C8.27 19.99 10.51 21 13 21c4.97 0 9-4.03 9-9s-4.03-9-9-9zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z"/>
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-gray-800 mb-2">سرعة الوصول</h3>
+            <p class="text-gray-600 text-sm">نصل إليك خلال 15-30 دقيقة في جميع أنحاء جدة</p>
+          </div>
+
+          <!-- Advantage 2 -->
+          <div class="text-center group">
+            <div class="w-20 h-20 bg-gradient-to-br from-secondary-500 to-secondary-700 rounded-full flex items-center justify-center mb-4 mx-auto group-hover:scale-110 transition-transform duration-300">
+              <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/>
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-gray-800 mb-2">أمان مضمون</h3>
+            <p class="text-gray-600 text-sm">معدات حديثة وفريق مدرب لضمان سلامة سيارتك</p>
+          </div>
+
+          <!-- Advantage 3 -->
+          <div class="text-center group">
+            <div class="w-20 h-20 bg-gradient-to-br from-accent-500 to-accent-700 rounded-full flex items-center justify-center mb-4 mx-auto group-hover:scale-110 transition-transform duration-300">
+              <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4z"/>
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-gray-800 mb-2">أسعار مناسبة</h3>
+            <p class="text-gray-600 text-sm">أسعار تنافسية وشفافة بدون رسوم خفية</p>
+          </div>
+
+          <!-- Advantage 4 -->
+          <div class="text-center group">
+            <div class="w-20 h-20 bg-gradient-to-br from-green-500 to-green-700 rounded-full flex items-center justify-center mb-4 mx-auto group-hover:scale-110 transition-transform duration-300">
+              <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-gray-800 mb-2">خبرة 10+ سنوات</h3>
+            <p class="text-gray-600 text-sm">خبرة طويلة في خدمة عملاء جدة والمنطقة الغربية</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coverage Area Section -->
+    <section class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <div class="max-w-4xl mx-auto text-center">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-8">
+            نغطي جميع أحياء جدة
+          </h2>
+          <div class="bg-white rounded-2xl p-8 shadow-lg">
+            <div class="grid md:grid-cols-3 gap-6 text-right">
+              <div>
+                <h3 class="font-bold text-primary-600 mb-3">شمال جدة</h3>
+                <ul class="space-y-1 text-gray-700 text-sm">
+                  <li>• الروضة</li>
+                  <li>• النزهة</li>
+                  <li>• الشاطئ</li>
+                  <li>• أبحر</li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="font-bold text-primary-600 mb-3">وسط جدة</h3>
+                <ul class="space-y-1 text-gray-700 text-sm">
+                  <li>• البلد</li>
+                  <li>• الصفا</li>
+                  <li>• المروة</li>
+                  <li>• الكندرة</li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="font-bold text-primary-600 mb-3">جنوب جدة</h3>
+                <ul class="space-y-1 text-gray-700 text-sm">
+                  <li>• الحمراء</li>
+                  <li>• الفيصلية</li>
+                  <li>• الرحاب</li>
+                  <li>• الواحة</li>
+                </ul>
+              </div>
+            </div>
+            <div class="mt-8 p-4 bg-primary-50 rounded-lg">
+              <p class="text-primary-800 font-medium">
+                🗺️ نخدم أيضاً: مكة المكرمة، المدينة المنورة، الطائف، ورابغ
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+            كيف تعمل خدمتنا؟
+          </h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            عملية بسيطة وسريعة للحصول على خدمة سطحة موثوقة
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          <!-- Step 1 -->
+          <div class="text-center">
+            <div class="w-16 h-16 bg-primary-500 text-white rounded-full flex items-center justify-center text-2xl font-bold mb-4 mx-auto">
+              1
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">اتصل بنا</h3>
+            <p class="text-gray-600">
+              اتصل على الرقم أو راسلنا عبر واتس اب وأخبرنا بموقعك ونوع الخدمة المطلوبة
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="text-center">
+            <div class="w-16 h-16 bg-secondary-500 text-white rounded-full flex items-center justify-center text-2xl font-bold mb-4 mx-auto">
+              2
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">نصل إليك</h3>
+            <p class="text-gray-600">
+              فريقنا المتخصص سيصل إلى موقعك خلال 15-30 دقيقة مع المعدات المناسبة
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="text-center">
+            <div class="w-16 h-16 bg-accent-500 text-white rounded-full flex items-center justify-center text-2xl font-bold mb-4 mx-auto">
+              3
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">ننجز المهمة</h3>
+            <p class="text-gray-600">
+              ننقل سيارتك بأمان إلى الوجهة المطلوبة أو نحل المشكلة في الموقع
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-gradient-to-r from-primary-600 to-primary-800">
+      <div class="container mx-auto px-4 text-center">
+        <div class="max-w-3xl mx-auto text-white">
+          <h2 class="text-3xl md:text-4xl font-bold mb-6">
+            هل تحتاج خدمة سطحة الآن؟
+          </h2>
+          <p class="text-xl mb-8 opacity-90">
+            لا تتردد في التواصل معنا - نحن متاحون على مدار الساعة لخدمتك
+          </p>
+          
+          <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a 
+              href="tel:+966501234567"
+              class="bg-white text-primary-600 px-8 py-4 rounded-lg font-bold text-lg hover:bg-gray-100 transition-all duration-300 transform hover:scale-105 shadow-lg inline-flex items-center justify-center"
+            >
+              <svg class="w-5 h-5 ml-2" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+              </svg>
+              اتصل الآن: 966501234567+
+            </a>
+            <a 
+              href="https://wa.me/966501234567?text=مرحباً، أحتاج خدمة سطحة في جدة"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="bg-green-500 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-green-600 transition-all duration-300 transform hover:scale-105 shadow-lg inline-flex items-center justify-center"
+            >
+              <svg class="w-5 h-5 ml-2" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+              </svg>
+              تواصل عبر واتس اب
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</BaseLayout>
